@@ -2,7 +2,7 @@
 
 > :warning: IF YOU ARE NEW TO GIT AND GITHUB:
 >
-> we highly recommend that read about [Git Branches](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows) and read this entire page CAREFULLY and COMPLETELY
+> we highly recommend that you read about [Git Branches](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows) and read this entire page CAREFULLY and COMPLETELY
 
 
 Navigate to your local repo and use the following command to pull the most recent version of the repo:
