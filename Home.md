@@ -6,7 +6,7 @@ This repository is where the Codecademy Community collaborates on developing an 
 
 ## Milestones
 
-- 
+- Started repo Wiki **(02/18/21)**
 - Added first stats command **(02/18/21)**
 - Changed bot prefix to cc! **(02/17/21)**
 - Major refactoring of project files **(02/16/21)**
