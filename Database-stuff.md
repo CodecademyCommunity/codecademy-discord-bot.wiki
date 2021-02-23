@@ -1,3 +1,77 @@
+# Installing on macOS
+
+## Download the `.dmg` file
+Link here: [MySQL downloads](https://dev.mysql.com/downloads/mysql/)
+Notes:
+* Make sure to choose the right OS from the dropdown menu
+* If it sends you to a page asking you to signup, look below for a small "No thanks, just start my download."
+
+## Install
+Click the `.dmg` file, follow the installer instructions. Do **NOT** forget the password you set for root. Once finished, you should be able to find a control panel for MySQL if you go to "System Preferences" (it's usually a new tile at the bottom)
+
+## Configure
+1. Make sure your MySQL instance is running. Go to System Preferences > MySQL and you should see a green dot for ACTIVE INSTANCE.
+2. You need to alias the `mysql` and `mysqladmin` commands so you can use them in the terminal:
+```
+$ alias mysql=/usr/local/mysql/bin/mysql
+$ alias mysqladmin=/usr/local/mysql/bin/mysqladmin
+```
+3. Now you can get into `mysql` and create a new database. First command will ask for your password. And don't forget to replace db_name with whatever name you want to give your database
+```
+$ mysql -u root -p
+$ mysql> CREATE DATABASE db_name
+```
+
+## Add database details to your `.env` file
+Remember that the `.env` file is where we keep all the passwords, tokens and other sensitive information. We included this file in `.gitignore` so you should have your own local copy and it will never be shared (you never should anyways).
+
+Add the following entries to your `.env` file:
+```
+DB_USER=
+DB_HOST=
+DB_DATABASE=
+DB_PASSWORD=
+```
+After each `=` add the corresponding information. Your `DB_USER` should be **root** unless you created a new one, `DB_HOST` is usually **localhost**, `DB_DATABASE` is the name you gave your database in the previous step, `DB_PASSWORD` is the password you set for **root** (again, unless you set a new user).
+Also note, you don't need to encapsulate these in `" "` unless they have spaces!
+
+## Change login for your database
+Now you need to change the way you login to your database so it will work with our codebase.
+1. Login to your dashboard, replacing db_name with the name you gave your db
+```
+$ mysql -u root -p db_name
+```
+2. Inside mysql, do the following replacing `password` with your password:
+```
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
+```
+
+## Recreate the database locally
+In order to make sure your local database has the same structure as the one the live bot uses, do the following:
+1. Navigate to the folder with the repo
+2. Run the following:
+```
+$ npm run db-recreate
+```
+3. Now let's make sure everything worked. Log back into your `mysql` dashboard and check the available tables:
+```
+mysql> SHOW TABLES;
+```
+You should see something similar to this:
+```
++--------------------+
+| Tables_in_db_name  |
++--------------------+
+| infractions        |
+| mod_log            |
+| verifications      |
++--------------------+
+```
+
+Congratulations! You are now ready to start using your local database with the repo for testing purposes :+1:
+
+# Utilities
+
 ## Wipe and recreate
 
 You can wipe the MySQL database and re-create all tables from scratch.
