@@ -13,10 +13,15 @@ Click the `.dmg` file, follow the installer instructions. Do **NOT** forget the 
 1. Make sure your MySQL instance is running. Go to System Preferences > MySQL and you should see a green dot for ACTIVE INSTANCE.
 2. You need to alias the `mysql` and `mysqladmin` commands so you can use them in the terminal:
 ```
-$ alias mysql=/usr/local/mysql/bin/mysql
-$ alias mysqladmin=/usr/local/mysql/bin/mysqladmin
+$ cd ~
+$ nano .zshrc
 ```
-3. Now you can get into `mysql` and create a new database. First command will ask for your password. And don't forget to replace db_name with whatever name you want to give your database
+3. Once you are inside the nano editor, copy and paste the following two lines:
+alias mysql="/usr/local/mysql/bin/mysql"
+alias mysqladmin="/usr/local/mysql/bin/mysqladmin"
+```
+4. To close nano, press control-X, answer yes to changes, and press enter to confirm file name
+5. Now you can get into `mysql` and create a new database. First command will ask for your password. And don't forget to replace db_name with whatever name you want to give your database
 ```
 $ mysql -u root -p
 $ mysql> CREATE DATABASE db_name
