@@ -17,6 +17,7 @@ $ cd ~
 $ nano .zshrc
 ```
 3. Once you are inside the nano editor, copy and paste the following two lines:
+```
 alias mysql="/usr/local/mysql/bin/mysql"
 alias mysqladmin="/usr/local/mysql/bin/mysqladmin"
 ```
