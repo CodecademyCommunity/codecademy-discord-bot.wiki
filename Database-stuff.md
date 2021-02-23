@@ -70,6 +70,8 @@ You should see something similar to this:
 
 Congratulations! You are now ready to start using your local database with the repo for testing purposes :+1:
 
+---
+
 # Utilities
 
 ## Wipe and recreate
