@@ -1,3 +1,9 @@
+# Table of Contents
+- [Installing on macOS](#installing-on-macos)
+- [Installing on Windows](#installing-on-windows)
+- [Installing on Linux](#installing-on-linux)
+- [Utilities](#utilities)
+
 # Installing on macOS
 
 ## Download the `.dmg` file
@@ -77,6 +83,20 @@ You should see something similar to this:
 Congratulations! You are now ready to start using your local database with the repo for testing purposes :+1:
 
 ---
+
+# Installing on Windows
+
+# Installing on Linux
+
+1. Follow [this article](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-20-04) to get set up.
+2. Inside of the mysql shell, create a database with the command `CREATE DATABASE your_db_name`.  If you want to use a separate (non-root) user to access this database, follow the instructions in the above article to create a new user.
+3. Change the password plugin used for authenticating the user you want to access the database:
+    ```sql
+     ALTER USER 'your_username'@'localhost' IDENTIFIED WITH mysql_native_password BY 'your_password';
+    ```
+4. Add the database details to your `.env` file (see [the instructions](#add-database-details-to-your-env-file) above)
+5. [Recreate the database locally](#recreate-the-database-locally) and you are ready to go.  
+
 
 # Utilities
 
