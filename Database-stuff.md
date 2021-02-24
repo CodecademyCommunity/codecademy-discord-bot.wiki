@@ -99,14 +99,20 @@ Notes:
 Follow the prompts given by the installer.  
 You can also check out this video if you are unsure of anything: https://youtu.be/GIRcpjg-3Eg?t=75
 
-If for some reason the installer finishes without having you set up a root user, etc., you can re-open the installer and click the <kbd>Reconfigure</kbd> button next to MySQL Server
+If for some reason the installer finishes without having you set up a root user, etc., you can re-open the installer and click the <kbd>Reconfigure</kbd> button next to MySQL Server:
+
+![Reconfig](https://github.com/CodecademyCommunity/codecademy-discord-bot/wiki/mysql-reconfig.png)
 
 ## Check that MySQL server is running
 
 To make sure your local server is running, use the search bar on your desktop, search for MySQL Workbench and open it.
 Under "MySQL Connections" you should see a connection called "Local Instance".  Click on it to open it up. If you are prompted for your root password, type that in to the pop-up.
 
+![MySQL Workbench](https://github.com/CodecademyCommunity/codecademy-discord-bot/wiki/mysql-workbench.png)
+
 On the left-hand side of the page, you should now see a panel with a section called "Management".  Click on "Server Status" to see if your server is running.  If it is, you should see a big green play button with the word "Running" underneath.  If you see a red stop button, go ahead and click it to start the server.
+
+![MySQL server status](https://github.com/CodecademyCommunity/codecademy-discord-bot/wiki/mysql-server-status.png)
 
 ## Open MySQL on the command line
 
