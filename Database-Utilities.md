@@ -25,17 +25,17 @@ $ npm run db-recreate
 You can add one or more tables if they are defined in `utils/data/tables.js` using the following command:
 
 ```bash
-npm run addtable table_1 table_2
+npm run add-table table_1 table_2
 ```
 
 > :heavy_exclamation_mark: If your PR requires adding a table in the database with this script, make sure you also [update `tables.js`](#updating-the-codebase) in your PR.
 
 ## Deleting Tables
 
-You can now delete one or more tables if the are defined in `utils/data/tables.js` using the following command:
+You can now delete one or more tables if they are defined in `utils/data/tables.js` using the following command:
 
 ```bash
-npm run droptable table_1 table_2
+npm run drop-table table_1 table_2
 ```
 
 > :heavy_exclamation_mark: If your PR requires deleting a table in the database with this script, make sure you also [update `tables.js`](#updating-the-codebase) in your PR.
@@ -45,13 +45,13 @@ npm run droptable table_1 table_2
 You can now add one column at a time to any table defined in `utils/data/tables.js` using the following command:
 
 ```bash
-npm run addcolumn table="table_name" col="column_name" type="COLUMN_TYPE"
+npm run add-column table="table_name" col="column_name" type="COLUMN_TYPE"
 ```
 
 The `type` argument can include as many words as you need to define the column. For example:
 
 ```bash
-$ npm run addcolumn table="user_notes" col="valid" type="BOOLEAN DEFAULT true"
+$ npm run add-column table="user_notes" col="valid" type="BOOLEAN DEFAULT true"
 ```
 
 > :heavy_exclamation_mark: If your PR requires adding a column in the database with this script, make sure you also [add that column to `tables.js`](#updating-the-codebase) in your PR.
