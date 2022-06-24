@@ -75,6 +75,8 @@ You should see something similar to this:
 +--------------------+
 | infractions        |
 | mod_log            |
+| msg_counter        |
+| user_notes         |
 | verifications      |
 +--------------------+
 ```
